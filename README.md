@@ -616,12 +616,6 @@ Use `FREYA_CLI_PATH` for project CLI extensions. Freya does not chain project
 `src/build/index.ts` or `src/build/server.ts` hooks. The removed scaffolder no longer
 uses `DANTE_CREATE_PATH`.
 
-## ESM Only
-
-This package only supports direct imports in an ESM context.
-
-For information on using it in a CommonJS context, please check [this page](https://gist.github.com/ShogunPanda/fe98fd23d77cdfb918010dbc42f4504d).
-
 ## Contributing to freya
 
 - Check out the latest master to make sure the feature hasn't been implemented or the bug hasn't been fixed yet.

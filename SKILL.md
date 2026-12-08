@@ -418,7 +418,7 @@ Environment: `FREYA_BUILD_VERSION` overrides Dante's timestamp version, `FREYA_W
 - Keep implementation details and maintenance invariants in this skill. Update this guide
   when changing the behavior it describes; do not copy obsolete implementation notes.
 - Preserve the README's sibling-package structure: package title and badges,
-  description and homepage, installation/usage, then ESM, contributing and copyright.
+  description and homepage, installation/usage, then contributing and copyright.
 
 ## Architecture
 
