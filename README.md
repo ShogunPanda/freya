@@ -1,8 +1,5 @@
 # @perseveranza-pets/freya
 
-[![Version](https://img.shields.io/npm/v/@perseveranza-pets/freya.svg)](https://npm.im/@perseveranza-pets/freya)
-[![Dependencies](https://img.shields.io/librariesio/release/npm/@perseveranza-pets/freya)](https://libraries.io/npm/@perseveranza-pets/freya)
-
 Opinionated JSX based slides generator.
 
 https://sw.cowtech.it/freya
