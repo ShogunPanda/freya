@@ -64,9 +64,9 @@ async function loadIcon(
   id: string,
   name: string
 ): Promise<void> {
-  const fileName = `fa${camelCase(`${name}`).replaceAll(/\s/g, '')}.js`
-  const path = `node_modules/@fortawesome/free-solid-svg-icons/${fileName}`
-  const { width, height, svgPathData } = await import(resolve(process.cwd(), path))
+  const iconName = `fa${camelCase(`${name}`).replaceAll(/\s/g, '')}`
+  // Resolve Freya's dependency without requiring consumer-level hoisting.
+  const { width, height, svgPathData } = await import(`@fortawesome/free-solid-svg-icons/${iconName}`)
   const definitionId = generateSVGId(svgsDefinitions.length)
 
   // Generate the ID

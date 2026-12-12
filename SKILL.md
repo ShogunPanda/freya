@@ -611,9 +611,12 @@ Environment: `FREYA_BUILD_VERSION` overrides Dante's timestamp version, `FREYA_W
 
 ## Verification
 
-- Keep TypeScript 7's compiler installed as `@typescript/native` and the TypeScript 6
-  compatibility API aliased as `typescript` for typescript-eslint. Builds use `tsc`;
-  lint tooling imports `typescript` because TypeScript 7 does not expose that API.
+- This repository uses TypeScript 6 for both compilation and lint tooling. Builds
+  use `tsc`; do not add a separate native compiler here.
+- Consumer projects that need TypeScript 7 can install its compiler separately as
+  `@typescript/native` while keeping the TypeScript 6 API as `typescript` for
+  typescript-eslint. Invoke the intended compiler explicitly to avoid bin conflicts;
+  TypeScript 7 does not expose the compatibility API that lint tooling needs.
 - Wrap the Cowtech ESLint preset with `@eslint/compat` while its legacy plugins
   depend on rule APIs removed in ESLint 10.
 - `npm test` is a placeholder, not evidence of verification. The cache regression
