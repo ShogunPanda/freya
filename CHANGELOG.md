@@ -1,3 +1,7 @@
+### 2026-12-12 / 2.2.2
+
+- fix: Updated dependencies and fixed isolated icon resolution.
+
 ### 2026-11-02 / 2.2.1
 
 - fix: Honored inherited JSX runtime configuration in application builds.
